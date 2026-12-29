@@ -2,19 +2,11 @@
 
 Free Windows toolkit for working with stealer logs. Unpack archives, pull
 credentials, search for cards / TData / wallets, find seed phrases, and
-live-check Telegram sessions. Windows 10/11, 64-bit.
+live-check Telegram sessions.
 
 Official site: [source-shade.com](https://source-shade.com)
 
 **Download:** [Releases](https://github.com/TSP68/tsp68-checker/releases/latest) → get `TSP68-v2.zip`, extract, run `TSP68 V2.exe`.
-
----
-
-## Screenshots
-
-![Home screen](screenshots/home.png)
-![Archive to ULP](screenshots/ulp-result.png)
-![TData Checker](screenshots/tdata-checker.png)
 
 ---
 
